@@ -4,7 +4,7 @@ A fast, juicy arcade space shooter built with **vanilla JavaScript**, **Canvas 2
 
 Survive endless waves of neon enemies, grab powerups, chain kills for a score multiplier, and take down the **VOID SENTINEL** boss every 5th wave. All sound effects are synthesized live in the browser; the game loads no external assets.
 
-![NEON VOID gameplay](screenshot.png)
+![NEON VOID — arcade space shooter](screenshot.svg)
 
 ## Play
 
